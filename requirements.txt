@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# PIGDT — Physics-Informed Generative Digital Twin
+# Python dependencies
+# Tested with Python 3.10 / 3.11
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Core scientific stack
+numpy>=1.24
+scipy>=1.11
+pandas>=2.0
+
+# Deep learning
+torch>=2.1
+torchvision>=0.16
+
+# Graph neural networks (optional — DenseGATLayer does not require this)
+# torch-scatter>=2.1.2        # pip install torch-scatter -f https://data.pyg.org/whl/torch-2.1.0+cu121.html
+
+# Wavelet transforms
+PyWavelets>=1.5
+
+# Topological data analysis
+ripser>=0.6.4
+persim>=0.3.1                # Wasserstein / bottleneck distances between persistence diagrams
+
+# Physionet WFDB format
+wfdb>=4.1.2
+
+# Machine learning utilities
+scikit-learn>=1.3
+
+# SHAP interpretability
+shap>=0.44
+
+# Graph operations
+networkx>=3.2
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+
+# Reproducibility / logging
+tqdm>=4.66
